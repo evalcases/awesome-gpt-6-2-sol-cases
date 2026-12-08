@@ -1,4 +1,4 @@
-# Awesome GPT-6.2 Sol cases
+# Awesome GPT-6.2 Sol cases: examples & prompts
 
 The best real-world GPT-6.2 Sol outputs people posted, picked by [VibeBench](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
