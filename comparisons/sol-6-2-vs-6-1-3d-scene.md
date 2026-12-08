@@ -13,9 +13,9 @@ The same 3D prompt run on GPT-6.1 Sol and GPT-6.2 Sol, showing a clear jump in s
 
 ## Side-by-side output
 
-[![3D Scene: GPT-6.2 Sol vs GPT-6.1 Sol — play on EvalCases](https://files.evalcases.com/cases/sol-6-2-vs-6-1-3d-scene/video-1-poster-5b7355ad9d81.jpg)](https://www.evalcases.com/cases/sol-6-2-vs-6-1-3d-scene)
+[![3D Scene: GPT-6.2 Sol vs GPT-6.1 Sol — watch on EvalCases](https://files.evalcases.com/cases/sol-6-2-vs-6-1-3d-scene/video-1-poster-5b7355ad9d81.jpg)](https://www.evalcases.com/cases/sol-6-2-vs-6-1-3d-scene)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/sol-6-2-vs-6-1-3d-scene) · [Video file](https://files.evalcases.com/cases/sol-6-2-vs-6-1-3d-scene/video-1-316188886f83.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/sol-6-2-vs-6-1-3d-scene)
 
 ## What the author said
 

@@ -13,9 +13,9 @@ A cinematic 3D supernova simulation with a collapsing star, massive shockwaves a
 
 ## Output
 
-[![Cinematic 3D Supernova Explosion — play on EvalCases](https://files.evalcases.com/cases/cinematic-3d-supernova-explosion/video-1-poster-018ad63d925c.jpg)](https://www.evalcases.com/cases/cinematic-3d-supernova-explosion)
+[![Cinematic 3D Supernova Explosion — watch on EvalCases](https://files.evalcases.com/cases/cinematic-3d-supernova-explosion/video-1-poster-018ad63d925c.jpg)](https://www.evalcases.com/cases/cinematic-3d-supernova-explosion)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/cinematic-3d-supernova-explosion) · [Video file](https://files.evalcases.com/cases/cinematic-3d-supernova-explosion/video-1-387c3d42a21a.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/cinematic-3d-supernova-explosion)
 
 **Note:** Via @pankajkumar_dev on X.
 

@@ -22,9 +22,9 @@ An interactive Three.js web piece on the theme "The End of Time", built to push 
 
 ## Output
 
-[![The End of Time: Interactive Three.js Scene — play on EvalCases](https://files.evalcases.com/cases/end-of-time-threejs-interactive/video-1-poster-618e47b08986.jpg)](https://www.evalcases.com/cases/end-of-time-threejs-interactive)
+[![The End of Time: Interactive Three.js Scene — watch on EvalCases](https://files.evalcases.com/cases/end-of-time-threejs-interactive/video-1-poster-618e47b08986.jpg)](https://www.evalcases.com/cases/end-of-time-threejs-interactive)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/end-of-time-threejs-interactive) · [Video file](https://files.evalcases.com/cases/end-of-time-threejs-interactive/video-1-818eda21b9c9.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/end-of-time-threejs-interactive)
 
 **Note:** Via @Khazix0918 on X. Tested while routed to GPT-6.2 Sol.
 

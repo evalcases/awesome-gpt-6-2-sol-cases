@@ -13,9 +13,9 @@ A from-scratch 3D environment with a planet, clouds and a temple, rendered witho
 
 ## Output
 
-[![Planet, Clouds and Temple Environment — play on EvalCases](https://files.evalcases.com/cases/planet-clouds-temple-environment/video-1-poster-0cbaf6313ef2.jpg)](https://www.evalcases.com/cases/planet-clouds-temple-environment)
+[![Planet, Clouds and Temple Environment — watch on EvalCases](https://files.evalcases.com/cases/planet-clouds-temple-environment/video-1-poster-0cbaf6313ef2.jpg)](https://www.evalcases.com/cases/planet-clouds-temple-environment)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/planet-clouds-temple-environment) · [Video file](https://files.evalcases.com/cases/planet-clouds-temple-environment/video-1-bd2ec92a5b61.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/planet-clouds-temple-environment)
 
 **Note:** Via @Mr_Salio on X. Creator's first output from the model.
 

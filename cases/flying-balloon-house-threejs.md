@@ -14,9 +14,9 @@ A house lifted by balloons over a green field in Three.js, where the model gener
 
 ## Output
 
-[![Flying Balloon House in Three.js — play on EvalCases](https://files.evalcases.com/cases/flying-balloon-house-threejs/video-1-poster-c3a6e52c7e7c.jpg)](https://www.evalcases.com/cases/flying-balloon-house-threejs)
+[![Flying Balloon House in Three.js — watch on EvalCases](https://files.evalcases.com/cases/flying-balloon-house-threejs/video-1-poster-c3a6e52c7e7c.jpg)](https://www.evalcases.com/cases/flying-balloon-house-threejs)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/flying-balloon-house-threejs) · [Video file](https://files.evalcases.com/cases/flying-balloon-house-threejs/video-1-cbc55a520d31.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/flying-balloon-house-threejs)
 
 **Note:** Via @TimJayas on X. Creator notes the background was made with an image-generation model rather than code.
 

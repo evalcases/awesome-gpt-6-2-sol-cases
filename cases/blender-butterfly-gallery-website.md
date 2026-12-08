@@ -14,9 +14,9 @@ A butterfly gallery website built by GPT-6.2 Sol using Blender, with highly deta
 
 ## Output
 
-[![Butterfly Gallery Website with Blender — play on EvalCases](https://files.evalcases.com/cases/blender-butterfly-gallery-website/video-1-poster-2f054c454b8a.jpg)](https://www.evalcases.com/cases/blender-butterfly-gallery-website)
+[![Butterfly Gallery Website with Blender — watch on EvalCases](https://files.evalcases.com/cases/blender-butterfly-gallery-website/video-1-poster-2f054c454b8a.jpg)](https://www.evalcases.com/cases/blender-butterfly-gallery-website)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/blender-butterfly-gallery-website) · [Video file](https://files.evalcases.com/cases/blender-butterfly-gallery-website/video-1-41a9146d9b07.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/blender-butterfly-gallery-website)
 
 **Note:** Via @DeryaTR_ on X. Built using Blender; creator says GPT-6.2 Astra was slightly more detailed.
 
