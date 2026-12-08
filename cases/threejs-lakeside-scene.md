@@ -1,6 +1,6 @@
 # Three.js Lakeside with Boat and Waterfall
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/threejs-lakeside-scene
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/threejs-lakeside-scene
 
 A Three.js lakeside scene with a boat, a waterfall, trees and butterflies.
 
@@ -16,11 +16,11 @@ A Three.js lakeside scene with a boat, a waterfall, trees and butterflies.
 
 [![Three.js Lakeside with Boat and Waterfall](../assets/threejs-lakeside-scene.jpg)](https://www.evalcases.com/cases/threejs-lakeside-scene)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/threejs-lakeside-scene)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/threejs-lakeside-scene)
 
 **Note:** Via @TokenGremlin on X.
 
 ---
-[Original post](https://x.com/TokenGremlin/status/2119852532616790037) by @TokenGremlin · added to EvalCases on 2026-11-09 · [View on evalcases.com](https://www.evalcases.com/cases/threejs-lakeside-scene)
+[Original post](https://x.com/TokenGremlin/status/2119852532616790037) by @TokenGremlin · added to VibeBench on 2026-11-09 · [View on evalcases.com](https://www.evalcases.com/cases/threejs-lakeside-scene)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-2-sol-cases/issues/new)._

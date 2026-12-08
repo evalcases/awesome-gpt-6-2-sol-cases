@@ -1,6 +1,6 @@
 # SVG Pelican and Two Crabs on Bicycles
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/svg-pelican-and-crabs-on-bicycles
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/svg-pelican-and-crabs-on-bicycles
 
 An SVG animation of a pelican and two crabs riding bicycles.
 
@@ -22,11 +22,11 @@ SVG animation of pelican and 2 crabs riding bicycles side view
 
 [![SVG Pelican and Two Crabs on Bicycles](https://files.evalcases.com/cases/svg-pelican-and-crabs-on-bicycles/cover-12e6e06b8773.jpg)](https://www.evalcases.com/cases/svg-pelican-and-crabs-on-bicycles)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/svg-pelican-and-crabs-on-bicycles)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/svg-pelican-and-crabs-on-bicycles)
 
 **Note:** Via @HarshithLucky3 on X.
 
 ---
-[Original post](https://x.com/HarshithLucky3/status/2119418918616150080) by @HarshithLucky3 · added to EvalCases on 2026-11-08 · [View on evalcases.com](https://www.evalcases.com/cases/svg-pelican-and-crabs-on-bicycles)
+[Original post](https://x.com/HarshithLucky3/status/2119418918616150080) by @HarshithLucky3 · added to VibeBench on 2026-11-08 · [View on evalcases.com](https://www.evalcases.com/cases/svg-pelican-and-crabs-on-bicycles)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-2-sol-cases/issues/new)._

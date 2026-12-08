@@ -1,6 +1,6 @@
 # The End of Time: Interactive Three.js Scene
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/end-of-time-threejs-interactive
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/end-of-time-threejs-interactive
 
 An interactive Three.js web piece on the theme "The End of Time", built to push composition, lighting, materials and particles, with free mouse interaction.
 
@@ -22,13 +22,13 @@ An interactive Three.js web piece on the theme "The End of Time", built to push 
 
 ## Output
 
-[![The End of Time: Interactive Three.js Scene — watch on EvalCases](https://files.evalcases.com/cases/end-of-time-threejs-interactive/video-1-poster-618e47b08986.jpg)](https://www.evalcases.com/cases/end-of-time-threejs-interactive)
+[![The End of Time: Interactive Three.js Scene — watch on VibeBench](https://files.evalcases.com/cases/end-of-time-threejs-interactive/video-1-poster-618e47b08986.jpg)](https://www.evalcases.com/cases/end-of-time-threejs-interactive)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/end-of-time-threejs-interactive)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/end-of-time-threejs-interactive)
 
 **Note:** Via @Khazix0918 on X. Tested while routed to GPT-6.2 Sol.
 
 ---
-[Original post](https://x.com/Khazix0918/status/2119507514459144677) by @Khazix0918 · added to EvalCases on 2026-11-08 · [View on evalcases.com](https://www.evalcases.com/cases/end-of-time-threejs-interactive)
+[Original post](https://x.com/Khazix0918/status/2119507514459144677) by @Khazix0918 · added to VibeBench on 2026-11-08 · [View on evalcases.com](https://www.evalcases.com/cases/end-of-time-threejs-interactive)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-2-sol-cases/issues/new)._
