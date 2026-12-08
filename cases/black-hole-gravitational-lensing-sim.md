@@ -13,7 +13,7 @@ A 3D black hole simulation with gravitational lensing and a glowing accretion di
 
 ## Output
 
-[![Black Hole with Gravitational Lensing — watch on VibeBench](https://files.evalcases.com/cases/black-hole-gravitational-lensing-sim/video-1-poster-e3708d606e05.jpg)](https://www.evalcases.com/cases/black-hole-gravitational-lensing-sim)
+[![Black Hole with Gravitational Lensing — watch on VibeBench](https://files.evalcases.com/cases/black-hole-gravitational-lensing-sim/poster-bc4447785546.jpg)](https://www.evalcases.com/cases/black-hole-gravitational-lensing-sim)
 
 ▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/black-hole-gravitational-lensing-sim)
 
