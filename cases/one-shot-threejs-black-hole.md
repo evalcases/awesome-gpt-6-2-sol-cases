@@ -14,9 +14,13 @@ A one-shot Three.js black hole in a single HTML file.
 
 ## Output
 
-[![One-Shot Three.js Black Hole](https://files.evalcases.com/cases/one-shot-threejs-black-hole/cover-123eadfc0165.jpg)](https://www.evalcases.com/cases/one-shot-threejs-black-hole)
+[![One-Shot Three.js Black Hole — watch on VibeBench](https://files.evalcases.com/cases/one-shot-threejs-black-hole/x-image-c297c729a0e3.jpg)](https://www.evalcases.com/cases/one-shot-threejs-black-hole)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/one-shot-threejs-black-hole)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/one-shot-threejs-black-hole)
+
+[![One-Shot Three.js Black Hole](https://files.evalcases.com/cases/one-shot-threejs-black-hole/x-image-deba11207894.jpg)](https://www.evalcases.com/cases/one-shot-threejs-black-hole)
+
+[![One-Shot Three.js Black Hole](https://files.evalcases.com/cases/one-shot-threejs-black-hole/x-image-e786cf1f86c3.jpg)](https://www.evalcases.com/cases/one-shot-threejs-black-hole)
 
 **Note:** Via @TokenGremlin on X.
 

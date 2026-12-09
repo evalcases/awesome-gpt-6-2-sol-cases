@@ -14,9 +14,13 @@ Three.js scenes, including a castle, generated from one prompt and packed into o
 
 ## Output
 
-[![One-Prompt Three.js Castle Scenes](https://files.evalcases.com/cases/one-prompt-threejs-castle-scenes/cover-a2cf177269ef.jpg)](https://www.evalcases.com/cases/one-prompt-threejs-castle-scenes)
+[![One-Prompt Three.js Castle Scenes — watch on VibeBench](https://files.evalcases.com/cases/one-prompt-threejs-castle-scenes/x-image-8d1caa51af6d.jpg)](https://www.evalcases.com/cases/one-prompt-threejs-castle-scenes)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/one-prompt-threejs-castle-scenes)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/one-prompt-threejs-castle-scenes)
+
+[![One-Prompt Three.js Castle Scenes](https://files.evalcases.com/cases/one-prompt-threejs-castle-scenes/x-image-5b751df2d6a4.jpg)](https://www.evalcases.com/cases/one-prompt-threejs-castle-scenes)
+
+[![One-Prompt Three.js Castle Scenes](https://files.evalcases.com/cases/one-prompt-threejs-castle-scenes/x-image-b39d93dfe248.jpg)](https://www.evalcases.com/cases/one-prompt-threejs-castle-scenes)
 
 **Note:** Via @TokenGremlin on X.
 

@@ -20,9 +20,9 @@ SVG animation of pelican and 2 crabs riding bicycles side view
 
 ## Output
 
-[![SVG Pelican and Two Crabs on Bicycles](https://files.evalcases.com/cases/svg-pelican-and-crabs-on-bicycles/cover-12e6e06b8773.jpg)](https://www.evalcases.com/cases/svg-pelican-and-crabs-on-bicycles)
+[![SVG Pelican and Two Crabs on Bicycles — watch on VibeBench](https://files.evalcases.com/cases/svg-pelican-and-crabs-on-bicycles/x-image-86f9539a81c7.jpg)](https://www.evalcases.com/cases/svg-pelican-and-crabs-on-bicycles)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/svg-pelican-and-crabs-on-bicycles)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/svg-pelican-and-crabs-on-bicycles)
 
 **Note:** Via @HarshithLucky3 on X.
 
