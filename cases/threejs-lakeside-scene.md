@@ -14,9 +14,11 @@ A Three.js lakeside scene with a boat, a waterfall, trees and butterflies.
 
 ## Output
 
-[![Three.js Lakeside with Boat and Waterfall](../assets/threejs-lakeside-scene.jpg)](https://www.evalcases.com/cases/threejs-lakeside-scene)
+[![Three.js Lakeside with Boat and Waterfall — watch on EvalCases](../assets/threejs-lakeside-scene.jpg)](https://www.evalcases.com/cases/threejs-lakeside-scene)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/threejs-lakeside-scene)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/threejs-lakeside-scene)
+
+[![Three.js Lakeside with Boat and Waterfall](https://files.evalcases.com/cases/threejs-lakeside-scene/x-image-a9aef538c904.jpg)](https://www.evalcases.com/cases/threejs-lakeside-scene)
 
 **Note:** Via @TokenGremlin on X.
 
