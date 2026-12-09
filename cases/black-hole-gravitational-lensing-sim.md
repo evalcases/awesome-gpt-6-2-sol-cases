@@ -1,6 +1,6 @@
 # Black Hole with Gravitational Lensing
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/black-hole-gravitational-lensing-sim
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/black-hole-gravitational-lensing-sim
 
 A 3D black hole simulation with gravitational lensing and a glowing accretion disk, built without external 3D assets.
 
@@ -13,13 +13,13 @@ A 3D black hole simulation with gravitational lensing and a glowing accretion di
 
 ## Output
 
-[![Black Hole with Gravitational Lensing — watch on VibeBench](https://files.evalcases.com/cases/black-hole-gravitational-lensing-sim/poster-bc4447785546.jpg)](https://www.evalcases.com/cases/black-hole-gravitational-lensing-sim)
+[![Black Hole with Gravitational Lensing — watch on EvalCases](https://files.evalcases.com/cases/black-hole-gravitational-lensing-sim/poster-bc4447785546.jpg)](https://www.evalcases.com/cases/black-hole-gravitational-lensing-sim)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/black-hole-gravitational-lensing-sim)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/black-hole-gravitational-lensing-sim)
 
 **Note:** Via @pankajkumar_dev on X.
 
 ---
-[Original post](https://x.com/pankajkumar_dev/status/2119469657291997366) by @pankajkumar_dev · added to VibeBench on 2026-11-08 · [View on evalcases.com](https://www.evalcases.com/cases/black-hole-gravitational-lensing-sim)
+[Original post](https://x.com/pankajkumar_dev/status/2119469657291997366) by @pankajkumar_dev · added to EvalCases on 2026-11-08 · [View on evalcases.com](https://www.evalcases.com/cases/black-hole-gravitational-lensing-sim)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-2-sol-cases/issues/new)._

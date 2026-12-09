@@ -1,6 +1,6 @@
 # Flying Balloon House in Three.js
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/flying-balloon-house-threejs
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/flying-balloon-house-threejs
 
 A house lifted by balloons over a green field in Three.js, where the model generated the background with an image model instead of coding it.
 
@@ -14,13 +14,13 @@ A house lifted by balloons over a green field in Three.js, where the model gener
 
 ## Output
 
-[![Flying Balloon House in Three.js — watch on VibeBench](https://files.evalcases.com/cases/flying-balloon-house-threejs/video-1-poster-c3a6e52c7e7c.jpg)](https://www.evalcases.com/cases/flying-balloon-house-threejs)
+[![Flying Balloon House in Three.js — watch on EvalCases](https://files.evalcases.com/cases/flying-balloon-house-threejs/video-1-poster-c3a6e52c7e7c.jpg)](https://www.evalcases.com/cases/flying-balloon-house-threejs)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/flying-balloon-house-threejs)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/flying-balloon-house-threejs)
 
 **Note:** Via @TimJayas on X. Creator notes the background was made with an image-generation model rather than code.
 
 ---
-[Original post](https://x.com/TimJayas/status/2122780669973787008) by @TimJayas · added to VibeBench on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/flying-balloon-house-threejs)
+[Original post](https://x.com/TimJayas/status/2122780669973787008) by @TimJayas · added to EvalCases on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/flying-balloon-house-threejs)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-2-sol-cases/issues/new)._

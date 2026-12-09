@@ -1,6 +1,6 @@
 # UFO Arrival over the Ocean: Codex vs API
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/ufo-arrival-codex-vs-api
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/ufo-arrival-codex-vs-api
 
 A UFO hovering over the sea at sunset, built from the same prompt and reference image in Codex and via the API, which the creator used to probe GPT-6.2 Sol routing.
 
@@ -13,13 +13,13 @@ A UFO hovering over the sea at sunset, built from the same prompt and reference 
 
 ## Output
 
-[![UFO Arrival over the Ocean: Codex vs API — watch on VibeBench](https://files.evalcases.com/cases/ufo-arrival-codex-vs-api/video-1-poster-5760b704a58c.jpg)](https://www.evalcases.com/cases/ufo-arrival-codex-vs-api)
+[![UFO Arrival over the Ocean: Codex vs API — watch on EvalCases](https://files.evalcases.com/cases/ufo-arrival-codex-vs-api/video-1-poster-5760b704a58c.jpg)](https://www.evalcases.com/cases/ufo-arrival-codex-vs-api)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/ufo-arrival-codex-vs-api)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/ufo-arrival-codex-vs-api)
 
 **Note:** Via @JustinGorya on X. Same prompt and reference image; creator suspects Codex routed GPT-6.1 Sol requests to GPT-6.2 Sol. Unconfirmed.
 
 ---
-[Original post](https://x.com/JustinGorya/status/2119433734059401260) by @JustinGorya · added to VibeBench on 2026-11-08 · [View on evalcases.com](https://www.evalcases.com/cases/ufo-arrival-codex-vs-api)
+[Original post](https://x.com/JustinGorya/status/2119433734059401260) by @JustinGorya · added to EvalCases on 2026-11-08 · [View on evalcases.com](https://www.evalcases.com/cases/ufo-arrival-codex-vs-api)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-2-sol-cases/issues/new)._

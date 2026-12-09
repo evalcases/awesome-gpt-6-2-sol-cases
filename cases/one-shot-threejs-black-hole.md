@@ -1,6 +1,6 @@
 # One-Shot Three.js Black Hole
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/one-shot-threejs-black-hole
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/one-shot-threejs-black-hole
 
 A one-shot Three.js black hole in a single HTML file.
 
@@ -14,9 +14,9 @@ A one-shot Three.js black hole in a single HTML file.
 
 ## Output
 
-[![One-Shot Three.js Black Hole — watch on VibeBench](https://files.evalcases.com/cases/one-shot-threejs-black-hole/x-image-c297c729a0e3.jpg)](https://www.evalcases.com/cases/one-shot-threejs-black-hole)
+[![One-Shot Three.js Black Hole — watch on EvalCases](https://files.evalcases.com/cases/one-shot-threejs-black-hole/x-image-c297c729a0e3.jpg)](https://www.evalcases.com/cases/one-shot-threejs-black-hole)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/one-shot-threejs-black-hole)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/one-shot-threejs-black-hole)
 
 [![One-Shot Three.js Black Hole](https://files.evalcases.com/cases/one-shot-threejs-black-hole/x-image-deba11207894.jpg)](https://www.evalcases.com/cases/one-shot-threejs-black-hole)
 
@@ -25,6 +25,6 @@ A one-shot Three.js black hole in a single HTML file.
 **Note:** Via @TokenGremlin on X.
 
 ---
-[Original post](https://x.com/TokenGremlin/status/2119395930805879165) by @TokenGremlin · added to VibeBench on 2026-11-08 · [View on evalcases.com](https://www.evalcases.com/cases/one-shot-threejs-black-hole)
+[Original post](https://x.com/TokenGremlin/status/2119395930805879165) by @TokenGremlin · added to EvalCases on 2026-11-08 · [View on evalcases.com](https://www.evalcases.com/cases/one-shot-threejs-black-hole)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-2-sol-cases/issues/new)._
