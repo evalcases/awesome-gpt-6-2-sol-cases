@@ -6,7 +6,7 @@ The same 3D prompt run on GPT-6.1 Sol and GPT-6.2 Sol, showing a clear jump in s
 
 | | |
 |---|---|
-| Models | [GPT-6.2 Sol](../README.md) vs [GPT-6.1 Sol](https://www.evalcases.com/models/gpt-6-1-sol) |
+| Models | [GPT-6.2 Sol](../README.md) vs [GPT-6.1 Sol](https://github.com/evalcases/awesome-gpt-6-1-sol-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@LuminaBench](https://x.com/LuminaBench) |
 | Original post | 53k views · 546 likes · 13 reposts · 38 replies (as of 2026-12-07) |
