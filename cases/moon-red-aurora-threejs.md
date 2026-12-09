@@ -14,9 +14,9 @@ A self-contained Three.js moon scene lit by a red aurora.
 
 ## Output
 
-[![Moon Scene with Red Aurora](https://files.evalcases.com/cases/moon-red-aurora-threejs/cover-94aded305944.jpg)](https://www.evalcases.com/cases/moon-red-aurora-threejs)
+[![Moon Scene with Red Aurora — watch on VibeBench](https://files.evalcases.com/cases/moon-red-aurora-threejs/x-image-9f5e3b85f3b4.jpg)](https://www.evalcases.com/cases/moon-red-aurora-threejs)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/moon-red-aurora-threejs)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/moon-red-aurora-threejs)
 
 **Note:** Via @cherriessire on X.
 
