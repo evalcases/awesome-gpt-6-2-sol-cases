@@ -60,8 +60,8 @@ GPT-6.2 Sol side by side with other models. Each comparison also appears in the 
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sailing-ship-sol-vs-opus"><img src="assets/thumbs/sailing-ship-sol-vs-opus.jpg" width="200" alt="Sailing Ship: GPT-6.2 Sol vs Opus 5.5"></a><br><a href="comparisons/sailing-ship-sol-vs-opus.md">Sailing Ship: GPT-6.2 Sol vs Opus 5.5</a> · 👍 256</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-self-assembling-mech"><img src="assets/thumbs/astra-self-assembling-mech.jpg" width="200" alt="Self-Assembling Sci-Fi Mech"></a><br><a href="comparisons/astra-self-assembling-mech.md">Self-Assembling Sci-Fi Mech</a> · 👍 149</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sci-fi-mech-assembly-launch"><img src="assets/thumbs/sci-fi-mech-assembly-launch.jpg" width="200" alt="Sci-Fi Mech Assembly and Launch"></a><br><a href="comparisons/sci-fi-mech-assembly-launch.md">Sci-Fi Mech Assembly and Launch</a> · 👍 149</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-self-assembling-mech"><img src="assets/thumbs/astra-self-assembling-mech.jpg" width="200" alt="Self-Assembling Sci-Fi Mech"></a><br><a href="comparisons/astra-self-assembling-mech.md">Self-Assembling Sci-Fi Mech</a> · 👍 149</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-3d-chrome-dino"><img src="assets/thumbs/astra-3d-chrome-dino.jpg" width="200" alt="3D Chrome Dino"></a><br><a href="comparisons/astra-3d-chrome-dino.md">3D Chrome Dino</a> · 👍 114</td>
 </tr>
 <tr>
