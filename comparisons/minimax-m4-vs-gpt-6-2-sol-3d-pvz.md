@@ -9,7 +9,7 @@ Both models were asked to build a 3D Plants vs. Zombies game, then the models pl
 | Models | [MiniMax M4](https://github.com/evalcases/awesome-minimax-m4-cases) vs [GPT-6.2 Sol](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@ego_agent](https://x.com/ego_agent) |
-| Original post | 6.8k views · 36 likes · 1 reposts · 3 bookmarks · 0 replies (as of 2026-12-11) |
+| Original post | 6.8k views · 36 likes · 1 reposts · 3 bookmarks · 0 replies (as of 2026-12-12) |
 
 ## Side-by-side output
 
