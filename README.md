@@ -41,33 +41,27 @@ The best real-world GPT-6.2 Sol outputs people posted, picked by [EvalCases](htt
 </tr>
 </table>
 
-## Comparisons (28)
+## Comparisons (24)
 
 GPT-6.2 Sol side by side with other models. Each comparison also appears in the other models' repos.
 
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/alpine-gold-plane-four-models"><img src="assets/thumbs/alpine-gold-plane-four-models.jpg" width="200" alt="Alpine Gold Plane: Four-Model Comparison"></a><br><a href="comparisons/alpine-gold-plane-four-models.md">Alpine Gold Plane: Four-Model Comparison</a> · 👍 983</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-alpine-gold-airplane"><img src="assets/thumbs/astra-alpine-gold-airplane.jpg" width="200" alt="Alpine Gold Airplane"></a><br><a href="comparisons/astra-alpine-gold-airplane.md">Alpine Gold Airplane</a> · 👍 983</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/stillwater-koi-pond-sol-vs-opus"><img src="assets/thumbs/stillwater-koi-pond-sol-vs-opus.jpg" width="200" alt="Stillwater Koi Pond: GPT-6.2 Sol vs Opus 5.5"></a><br><a href="comparisons/stillwater-koi-pond-sol-vs-opus.md">Stillwater Koi Pond: GPT-6.2 Sol vs Opus 5.5</a> · 👍 750</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/threejs-black-hole-sol-vs-opus"><img src="assets/thumbs/threejs-black-hole-sol-vs-opus.jpg" width="200" alt="Three.js Black Hole: GPT-6.2 Sol vs Opus 5.5"></a><br><a href="comparisons/threejs-black-hole-sol-vs-opus.md">Three.js Black Hole: GPT-6.2 Sol vs Opus 5.5</a> · 👍 682</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sol-6-2-vs-6-1-3d-scene"><img src="assets/thumbs/sol-6-2-vs-6-1-3d-scene.jpg" width="200" alt="3D Scene: GPT-6.2 Sol vs GPT-6.1 Sol"></a><br><a href="comparisons/sol-6-2-vs-6-1-3d-scene.md">3D Scene: GPT-6.2 Sol vs GPT-6.1 Sol</a> · 👍 546</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sol-6-2-vs-6-1-3d-scene"><img src="assets/thumbs/sol-6-2-vs-6-1-3d-scene.jpg" width="200" alt="3D Scene: GPT-6.2 Sol vs GPT-6.1 Sol"></a><br><a href="comparisons/sol-6-2-vs-6-1-3d-scene.md">3D Scene: GPT-6.2 Sol vs GPT-6.1 Sol</a> · 👍 546</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/yonkers-mech-stomps-new-york"><img src="assets/thumbs/yonkers-mech-stomps-new-york.jpg" width="200" alt="Yonkers Mech Stomps New York"></a><br><a href="comparisons/yonkers-mech-stomps-new-york.md">Yonkers Mech Stomps New York</a> · 👍 351</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/animated-svgs-sol-vs-opus"><img src="assets/thumbs/animated-svgs-sol-vs-opus.jpg" width="200" alt="Animated SVGs: GPT-6.2 Sol vs Opus 5.5"></a><br><a href="comparisons/animated-svgs-sol-vs-opus.md">Animated SVGs: GPT-6.2 Sol vs Opus 5.5</a> · 👍 294</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/alpine-gold-plane-sol-vs-opus"><img src="assets/thumbs/alpine-gold-plane-sol-vs-opus.jpg" width="200" alt="Alpine Gold Plane: GPT-6.2 Sol vs Opus 5.5"></a><br><a href="comparisons/alpine-gold-plane-sol-vs-opus.md">Alpine Gold Plane: GPT-6.2 Sol vs Opus 5.5</a> · 👍 284</td>
-</tr>
-<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sailing-ship-sol-vs-opus"><img src="assets/thumbs/sailing-ship-sol-vs-opus.jpg" width="200" alt="Sailing Ship: GPT-6.2 Sol vs Opus 5.5"></a><br><a href="comparisons/sailing-ship-sol-vs-opus.md">Sailing Ship: GPT-6.2 Sol vs Opus 5.5</a> · 👍 256</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-self-assembling-mech"><img src="assets/thumbs/astra-self-assembling-mech.jpg" width="200" alt="Self-Assembling Sci-Fi Mech"></a><br><a href="comparisons/astra-self-assembling-mech.md">Self-Assembling Sci-Fi Mech</a> · 👍 149</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sci-fi-mech-assembly-launch"><img src="assets/thumbs/sci-fi-mech-assembly-launch.jpg" width="200" alt="Sci-Fi Mech Assembly and Launch"></a><br><a href="comparisons/sci-fi-mech-assembly-launch.md">Sci-Fi Mech Assembly and Launch</a> · 👍 149</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-3d-chrome-dino"><img src="assets/thumbs/astra-3d-chrome-dino.jpg" width="200" alt="3D Chrome Dino"></a><br><a href="comparisons/astra-3d-chrome-dino.md">3D Chrome Dino</a> · 👍 114</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sci-fi-mech-assembly-launch"><img src="assets/thumbs/sci-fi-mech-assembly-launch.jpg" width="200" alt="Sci-Fi Mech Assembly and Launch"></a><br><a href="comparisons/sci-fi-mech-assembly-launch.md">Sci-Fi Mech Assembly and Launch</a> · 👍 149</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chrome-dino-ragdoll-nightmare"><img src="assets/thumbs/chrome-dino-ragdoll-nightmare.jpg" width="200" alt="3D Chrome Dino with Ragdoll Crashes"></a><br><a href="comparisons/chrome-dino-ragdoll-nightmare.md">3D Chrome Dino with Ragdoll Crashes</a> · 👍 114</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/stormbreak-lighthouse-four-models"><img src="assets/thumbs/stormbreak-lighthouse-four-models.jpg" width="200" alt="Stormbreak Lighthouse: Four-Model Comparison"></a><br><a href="comparisons/stormbreak-lighthouse-four-models.md">Stormbreak Lighthouse: Four-Model Comparison</a> · 👍 101</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-threejs-octopus"><img src="assets/thumbs/astra-threejs-octopus.jpg" width="200" alt="Three.js Octopus"></a><br><a href="comparisons/astra-threejs-octopus.md">Three.js Octopus</a> · 👍 96</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/threejs-octopus-astra-vs-sol"><img src="assets/thumbs/threejs-octopus-astra-vs-sol.jpg" width="200" alt="Three.js Octopus: Astra vs Sol"></a><br><a href="comparisons/threejs-octopus-astra-vs-sol.md">Three.js Octopus: Astra vs Sol</a> · 👍 96</td>
 </tr>
 <tr>
