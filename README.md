@@ -41,7 +41,7 @@ The best real-world GPT-6.2 Sol outputs people posted, picked by [EvalCases](htt
 </tr>
 </table>
 
-## Comparisons (24)
+## Comparisons (25)
 
 GPT-6.2 Sol side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -78,8 +78,11 @@ GPT-6.2 Sol side by side with other models. Each comparison also appears in the 
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/3d-white-house-sol-vs-opus"><img src="assets/thumbs/3d-white-house-sol-vs-opus.jpg" width="200" alt="3D White House: GPT-6.2 Sol vs Opus 5.5"></a><br><a href="comparisons/3d-white-house-sol-vs-opus.md">3D White House: GPT-6.2 Sol vs Opus 5.5</a> · 👍 37</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/xuanzang-journey-deepseek-vs-sol-vs-opus-comparison"><img src="assets/thumbs/xuanzang-journey-deepseek-vs-sol-vs-opus-comparison.jpg" width="200" alt="Xuanzang's journey map animation, DeepSeek V4.1 Flash 1214 vs GPT 6.2 Sol vs Opus 5.5"></a><br><a href="comparisons/xuanzang-journey-deepseek-vs-sol-vs-opus-comparison.md">Xuanzang's journey map animation, DeepSeek V4.1 Flash 1214 vs GPT 6.2 Sol vs Opus 5.5</a> · 👍 19</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/looping-walk-cycle-four-models"><img src="assets/thumbs/looping-walk-cycle-four-models.jpg" width="200" alt="Looping Walk Cycle: Four Models"></a><br><a href="comparisons/looping-walk-cycle-four-models.md">Looping Walk Cycle: Four Models</a> · 👍 29</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/screenshot-worthy-webpage-sol-vs-opus"><img src="assets/thumbs/screenshot-worthy-webpage-sol-vs-opus.jpg" width="200" alt="Screenshot-Worthy Webpage: Sol vs Opus"></a><br><a href="comparisons/screenshot-worthy-webpage-sol-vs-opus.md">Screenshot-Worthy Webpage: Sol vs Opus</a> · 👍 28</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-saturn-and-walk-cycle"><img src="assets/thumbs/pelican-saturn-and-walk-cycle.jpg" width="200" alt="Pelican on Saturn's Rings and Walk Cycle"></a><br><a href="comparisons/pelican-saturn-and-walk-cycle.md">Pelican on Saturn's Rings and Walk Cycle</a> · 👍 12</td>
 </tr>
 </table>
