@@ -8,13 +8,25 @@ The best real-world GPT-6.2 Sol outputs people posted, picked by [EvalCases](htt
 **Released:** 2026-11-17  
 **On EvalCases:** https://www.evalcases.com/models/gpt-6-2-sol
 
+## Featured with Full Prompts
+
+Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on any page below:
+
+- **[Full prompt included] The End of Time: Interactive Three.js Scene** — GPT-6.2 Sol · 3D objects · [View & copy prompt](https://www.evalcases.com/cases/end-of-time-threejs-interactive)
+- **[Full prompt included] Yonkers Mech Stomps New York** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/yonkers-mech-stomps-new-york)
+- **[Full prompt included] Sailing Ship: GPT-6.2 Sol vs Opus 5.5** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/sailing-ship-sol-vs-opus)
+- **[Full prompt included] SVG Pelican and Two Crabs on Bicycles** — GPT-6.2 Sol · 2D graphics · [View & copy prompt](https://www.evalcases.com/cases/svg-pelican-and-crabs-on-bicycles)
+- **[Full prompt included] Interactive Realistic Tornado in Three.js** — GPT-6.2 Sol · Simulations & effects · [View & copy prompt](https://www.evalcases.com/cases/interactive-threejs-tornado)
+- **[Full prompt included] Giant Robot vs Giant Ginger Cat in New York: Four-Model Comparison** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/robot-vs-giant-cat-nyc-four-model-comparison)
+- **[Full prompt included] Screenshot-Worthy Webpage: Sol vs Opus** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/screenshot-worthy-webpage-sol-vs-opus)
+
 ## Cases (18)
 
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/threejs-cherry-blossom-village-day-night"><img src="assets/thumbs/threejs-cherry-blossom-village-day-night.jpg" width="200" alt="Cherry Blossom Village Day-to-Night in Three.js"></a><br><a href="cases/threejs-cherry-blossom-village-day-night.md">Cherry Blossom Village Day-to-Night in Three.js</a> · 👍 1.9k</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/one-prompt-threejs-castle-scenes"><img src="assets/thumbs/one-prompt-threejs-castle-scenes.jpg" width="200" alt="One-Prompt Three.js Castle Scenes"></a><br><a href="cases/one-prompt-threejs-castle-scenes.md">One-Prompt Three.js Castle Scenes</a> · 👍 1.3k</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/end-of-time-threejs-interactive"><img src="assets/thumbs/end-of-time-threejs-interactive.jpg" width="200" alt="The End of Time: Interactive Three.js Scene"></a><br><a href="cases/end-of-time-threejs-interactive.md">The End of Time: Interactive Three.js Scene</a> · 👍 1.1k</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/end-of-time-threejs-interactive"><img src="assets/thumbs/end-of-time-threejs-interactive.jpg" width="200" alt="The End of Time: Interactive Three.js Scene"></a><br><a href="cases/end-of-time-threejs-interactive.md">The End of Time: Interactive Three.js Scene</a> · 👍 1.1k<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/one-shot-threejs-black-hole"><img src="assets/thumbs/one-shot-threejs-black-hole.jpg" width="200" alt="One-Shot Three.js Black Hole"></a><br><a href="cases/one-shot-threejs-black-hole.md">One-Shot Three.js Black Hole</a> · 👍 965</td>
 </tr>
 <tr>
@@ -27,11 +39,11 @@ The best real-world GPT-6.2 Sol outputs people posted, picked by [EvalCases](htt
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/black-hole-gravitational-lensing-sim"><img src="assets/thumbs/black-hole-gravitational-lensing-sim.jpg" width="200" alt="Black Hole with Gravitational Lensing"></a><br><a href="cases/black-hole-gravitational-lensing-sim.md">Black Hole with Gravitational Lensing</a> · 👍 132</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/blender-butterfly-gallery-website"><img src="assets/thumbs/blender-butterfly-gallery-website.jpg" width="200" alt="Butterfly Gallery Website with Blender"></a><br><a href="cases/blender-butterfly-gallery-website.md">Butterfly Gallery Website with Blender</a> · 👍 126</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cinematic-3d-supernova-explosion"><img src="assets/thumbs/cinematic-3d-supernova-explosion.jpg" width="200" alt="Cinematic 3D Supernova Explosion"></a><br><a href="cases/cinematic-3d-supernova-explosion.md">Cinematic 3D Supernova Explosion</a> · 👍 112</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/svg-pelican-and-crabs-on-bicycles"><img src="assets/thumbs/svg-pelican-and-crabs-on-bicycles.jpg" width="200" alt="SVG Pelican and Two Crabs on Bicycles"></a><br><a href="cases/svg-pelican-and-crabs-on-bicycles.md">SVG Pelican and Two Crabs on Bicycles</a> · 👍 102</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/svg-pelican-and-crabs-on-bicycles"><img src="assets/thumbs/svg-pelican-and-crabs-on-bicycles.jpg" width="200" alt="SVG Pelican and Two Crabs on Bicycles"></a><br><a href="cases/svg-pelican-and-crabs-on-bicycles.md">SVG Pelican and Two Crabs on Bicycles</a> · 👍 102<br><small>Full prompt included</small></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/threejs-sailing-ship-interior"><img src="assets/thumbs/threejs-sailing-ship-interior.jpg" width="200" alt="Three.js Sailing Ship with Interior"></a><br><a href="cases/threejs-sailing-ship-interior.md">Three.js Sailing Ship with Interior</a> · 👍 95</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/interactive-threejs-tornado"><img src="assets/thumbs/interactive-threejs-tornado.jpg" width="200" alt="Interactive Realistic Tornado in Three.js"></a><br><a href="cases/interactive-threejs-tornado.md">Interactive Realistic Tornado in Three.js</a> · 👍 67</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/interactive-threejs-tornado"><img src="assets/thumbs/interactive-threejs-tornado.jpg" width="200" alt="Interactive Realistic Tornado in Three.js"></a><br><a href="cases/interactive-threejs-tornado.md">Interactive Realistic Tornado in Three.js</a> · 👍 67<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/3d-rube-goldberg-simulator"><img src="assets/thumbs/3d-rube-goldberg-simulator.jpg" width="200" alt="3D Rube Goldberg Machine Simulator"></a><br><a href="cases/3d-rube-goldberg-simulator.md">3D Rube Goldberg Machine Simulator</a> · 👍 64</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/threejs-giant-ocean-wave"><img src="assets/thumbs/threejs-giant-ocean-wave.jpg" width="200" alt="Giant Ocean Wave in Three.js"></a><br><a href="cases/threejs-giant-ocean-wave.md">Giant Ocean Wave in Three.js</a> · 👍 39</td>
 </tr>
@@ -53,10 +65,10 @@ GPT-6.2 Sol side by side with other models. Each comparison also appears in the 
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sol-6-2-vs-6-1-3d-scene"><img src="assets/thumbs/sol-6-2-vs-6-1-3d-scene.jpg" width="200" alt="3D Scene: GPT-6.2 Sol vs GPT-6.1 Sol"></a><br><a href="comparisons/sol-6-2-vs-6-1-3d-scene.md">3D Scene: GPT-6.2 Sol vs GPT-6.1 Sol</a> · 👍 546</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/yonkers-mech-stomps-new-york"><img src="assets/thumbs/yonkers-mech-stomps-new-york.jpg" width="200" alt="Yonkers Mech Stomps New York"></a><br><a href="comparisons/yonkers-mech-stomps-new-york.md">Yonkers Mech Stomps New York</a> · 👍 351</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/yonkers-mech-stomps-new-york"><img src="assets/thumbs/yonkers-mech-stomps-new-york.jpg" width="200" alt="Yonkers Mech Stomps New York"></a><br><a href="comparisons/yonkers-mech-stomps-new-york.md">Yonkers Mech Stomps New York</a> · 👍 351<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/animated-svgs-sol-vs-opus"><img src="assets/thumbs/animated-svgs-sol-vs-opus.jpg" width="200" alt="Animated SVGs: GPT-6.2 Sol vs Opus 5.5"></a><br><a href="comparisons/animated-svgs-sol-vs-opus.md">Animated SVGs: GPT-6.2 Sol vs Opus 5.5</a> · 👍 294</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/alpine-gold-plane-sol-vs-opus"><img src="assets/thumbs/alpine-gold-plane-sol-vs-opus.jpg" width="200" alt="Alpine Gold Plane: GPT-6.2 Sol vs Opus 5.5"></a><br><a href="comparisons/alpine-gold-plane-sol-vs-opus.md">Alpine Gold Plane: GPT-6.2 Sol vs Opus 5.5</a> · 👍 284</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sailing-ship-sol-vs-opus"><img src="assets/thumbs/sailing-ship-sol-vs-opus.jpg" width="200" alt="Sailing Ship: GPT-6.2 Sol vs Opus 5.5"></a><br><a href="comparisons/sailing-ship-sol-vs-opus.md">Sailing Ship: GPT-6.2 Sol vs Opus 5.5</a> · 👍 256</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sailing-ship-sol-vs-opus"><img src="assets/thumbs/sailing-ship-sol-vs-opus.jpg" width="200" alt="Sailing Ship: GPT-6.2 Sol vs Opus 5.5"></a><br><a href="comparisons/sailing-ship-sol-vs-opus.md">Sailing Ship: GPT-6.2 Sol vs Opus 5.5</a> · 👍 256<br><small>Full prompt included</small></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sci-fi-mech-assembly-launch"><img src="assets/thumbs/sci-fi-mech-assembly-launch.jpg" width="200" alt="Sci-Fi Mech Assembly and Launch"></a><br><a href="comparisons/sci-fi-mech-assembly-launch.md">Sci-Fi Mech Assembly and Launch</a> · 👍 149</td>
@@ -79,11 +91,11 @@ GPT-6.2 Sol side by side with other models. Each comparison also appears in the 
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/3d-white-house-sol-vs-opus"><img src="assets/thumbs/3d-white-house-sol-vs-opus.jpg" width="200" alt="3D White House: GPT-6.2 Sol vs Opus 5.5"></a><br><a href="comparisons/3d-white-house-sol-vs-opus.md">3D White House: GPT-6.2 Sol vs Opus 5.5</a> · 👍 37</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/xuanzang-journey-deepseek-vs-sol-vs-opus-comparison"><img src="assets/thumbs/xuanzang-journey-deepseek-vs-sol-vs-opus-comparison.jpg" width="200" alt="Xuanzang's journey map animation, DeepSeek V4.1 Flash 1214 vs GPT 6.2 Sol vs Opus 5.5"></a><br><a href="comparisons/xuanzang-journey-deepseek-vs-sol-vs-opus-comparison.md">Xuanzang's journey map animation, DeepSeek V4.1 Flash 1214 vs GPT 6.2 Sol vs Opus 5.5</a> · 👍 19</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/robot-vs-giant-cat-nyc-four-model-comparison"><img src="assets/thumbs/robot-vs-giant-cat-nyc-four-model-comparison.jpg" width="200" alt="Giant Robot vs Giant Ginger Cat in New York: Four-Model Comparison"></a><br><a href="comparisons/robot-vs-giant-cat-nyc-four-model-comparison.md">Giant Robot vs Giant Ginger Cat in New York: Four-Model Comparison</a> · 👍 24</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/robot-vs-giant-cat-nyc-four-model-comparison"><img src="assets/thumbs/robot-vs-giant-cat-nyc-four-model-comparison.jpg" width="200" alt="Giant Robot vs Giant Ginger Cat in New York: Four-Model Comparison"></a><br><a href="comparisons/robot-vs-giant-cat-nyc-four-model-comparison.md">Giant Robot vs Giant Ginger Cat in New York: Four-Model Comparison</a> · 👍 24<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/looping-walk-cycle-four-models"><img src="assets/thumbs/looping-walk-cycle-four-models.jpg" width="200" alt="Looping Walk Cycle: Four Models"></a><br><a href="comparisons/looping-walk-cycle-four-models.md">Looping Walk Cycle: Four Models</a> · 👍 29</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/screenshot-worthy-webpage-sol-vs-opus"><img src="assets/thumbs/screenshot-worthy-webpage-sol-vs-opus.jpg" width="200" alt="Screenshot-Worthy Webpage: Sol vs Opus"></a><br><a href="comparisons/screenshot-worthy-webpage-sol-vs-opus.md">Screenshot-Worthy Webpage: Sol vs Opus</a> · 👍 28</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/screenshot-worthy-webpage-sol-vs-opus"><img src="assets/thumbs/screenshot-worthy-webpage-sol-vs-opus.jpg" width="200" alt="Screenshot-Worthy Webpage: Sol vs Opus"></a><br><a href="comparisons/screenshot-worthy-webpage-sol-vs-opus.md">Screenshot-Worthy Webpage: Sol vs Opus</a> · 👍 28<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-saturn-and-walk-cycle"><img src="assets/thumbs/pelican-saturn-and-walk-cycle.jpg" width="200" alt="Pelican on Saturn's Rings and Walk Cycle"></a><br><a href="comparisons/pelican-saturn-and-walk-cycle.md">Pelican on Saturn's Rings and Walk Cycle</a> · 👍 12</td>
 </tr>
 </table>
